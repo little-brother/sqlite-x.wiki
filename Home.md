@@ -13,12 +13,13 @@ The app is a standalone version of [sqlite-wlx](https://github.com/little-brothe
 |Ctrl + Mouse wheel| Change font size |
 |Tab | Switch focus to the next control | 
 |Ctrl + Tab | Switch focus to the previous control |
-|F1|Open About 
 |Ctrl + C | Copy current value |
 |Shift + C | Copy selected row(s)|
 |Ctrl + Shift + C | Copy column|
 |Ctrl + Column click| Hide column|
 |Ctrl + Space|Restore all hidden columns|
+|Ins| Add new row |
+|Del | Delete selected row(s)|
 
 # Settings
 Settings are stored in `sqlite-x.ini`.<br>
