@@ -20,6 +20,9 @@ The app is a standalone version of [sqlite-wlx](https://github.com/little-brothe
 |Ctrl + Space|Restore all hidden columns|
 |Ins| Add new row |
 |Del | Delete selected row(s)|
+|Ctrl + 1, Ctrl + 2, ... | Sort by column number |
+|Ctrl + 0 | Sort by current column |
+|Ctrl + Space | Force open autocomplete in any input field |
 
 # Settings
 Settings are stored in `sqlite-x.ini`.<br>
