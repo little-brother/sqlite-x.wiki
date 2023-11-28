@@ -12,7 +12,7 @@ The app is a standalone version of [sqlite-wlx](https://github.com/little-brothe
 |-----|----------------|
 |Ctrl + Mouse wheel| Change font size |
 |Tab | Switch focus to the next control | 
-|Ctrl + Tab | Switch focus to the previous control |
+|Shift + Tab | Switch focus to the previous control |
 |Ctrl + C | Copy current value |
 |Shift + C | Copy selected row(s)|
 |Ctrl + Shift + C | Copy column|
