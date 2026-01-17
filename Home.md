@@ -1,6 +1,3 @@
-# About
-The app is a standalone version of [sqlite-wlx](https://github.com/little-brother/sqlite-wlx)-plugin for Total Commander. That is why the app code is slightly strange.
-
 # Filters
 * Use ABC as a column filter to find rows containing "ABC"
 * Use =ABC to find rows with column values equal to "ABC"
@@ -20,6 +17,7 @@ The app is a standalone version of [sqlite-wlx](https://github.com/little-brothe
 |Ctrl + Space|Restore all hidden columns|
 |Ins| Add new row |
 |Del | Delete selected row(s)|
+|Ctrl + D|Duplicate selected row(s)|
 |Ctrl + 1, Ctrl + 2, ... | Sort by column number |
 |Ctrl + 0 | Sort by current column |
 |Ctrl + Space | Force open autocomplete in any input field |
